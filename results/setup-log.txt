@@ -1,0 +1,92 @@
+﻿2026-12-02 00:41:44.240   Log opened. (Time zone: UTC+00:00)
+2026-12-02 00:41:44.240   Setup version: Inno Setup version 6.7.1
+2026-12-02 00:41:44.240   Original Setup EXE: D:\a\rng-snap\rng-snap\target\installer\Snap-Setup-0.9.0.exe
+2026-12-02 00:41:44.240   Setup command line: /SL5="$901D6,1673879,880128,D:\a\rng-snap\rng-snap\target\installer\Snap-Setup-0.9.0.exe" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER /TASKS="autostart,openwith,desktopicon" /LOG=results\setup-log.txt
+2026-12-02 00:41:44.240   Windows version: 10.0.26100
+2026-12-02 00:41:44.240   Windows architecture: x64 (64-bit)
+2026-12-02 00:41:44.240   Machine types supported by system: x86 x64
+2026-12-02 00:41:44.240   User privileges: Administrative
+2026-12-02 00:41:44.242   Administrative install mode: No
+2026-12-02 00:41:44.242   Install mode root key: HKEY_CURRENT_USER
+2026-12-02 00:41:44.242   64-bit install mode: Yes
+2026-12-02 00:41:44.242   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-02 00:41:44.244   Created protected temporary directory: C:\Users\RUNNER~1\AppData\Local\Temp\is-1L2CEU7SHP.tmp
+2026-12-02 00:41:45.360   Found 1 files to register with RestartManager.
+2026-12-02 00:41:45.360   Calling RestartManager's RmGetList.
+2026-12-02 00:41:45.368   RmGetList finished successfully.
+2026-12-02 00:41:45.368   RestartManager found no applications using one of our files.
+2026-12-02 00:41:45.386   Starting the installation process.
+2026-12-02 00:41:45.390   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\Snap
+2026-12-02 00:41:45.392   Directory for uninstall files: C:\Users\runneradmin\AppData\Local\Programs\Snap
+2026-12-02 00:41:45.392   Creating new uninstall log: C:\Users\runneradmin\AppData\Local\Programs\Snap\unins000.dat
+2026-12-02 00:41:45.394   -- File entry --
+2026-12-02 00:41:45.394   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\Snap\unins000.exe
+2026-12-02 00:41:45.394   Non-default bitness: 32-bit
+2026-12-02 00:41:45.396   Time stamp of our file: 2026-12-02 00:41:44.179
+2026-12-02 00:41:45.396   Installing the file.
+2026-12-02 00:41:45.408   Successfully installed the file.
+2026-12-02 00:41:45.408   -- File entry --
+2026-12-02 00:41:45.408   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\Snap\Snap.exe
+2026-12-02 00:41:45.408   Time stamp of our file: 2026-12-02 00:39:28.000
+2026-12-02 00:41:45.408   Installing the file.
+2026-12-02 00:41:45.479   Successfully installed the file.
+2026-12-02 00:41:45.479   -- Icon entry --
+2026-12-02 00:41:45.479   Dest filename: C:\Users\runneradmin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Snap.lnk
+2026-12-02 00:41:45.479   Creating the icon.
+2026-12-02 00:41:45.538   Successfully created the icon.
+2026-12-02 00:41:45.543   -- Icon entry --
+2026-12-02 00:41:45.543   Dest filename: C:\Users\runneradmin\Desktop\Snap.lnk
+2026-12-02 00:41:45.543   Creating the icon.
+2026-12-02 00:41:45.548   Successfully created the icon.
+2026-12-02 00:41:45.558   -- Registry entry --
+2026-12-02 00:41:45.558   Key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+2026-12-02 00:41:45.558   Value name: Snap
+2026-12-02 00:41:45.558   Creating or opening the key.
+2026-12-02 00:41:45.558   Creating or setting the value.
+2026-12-02 00:41:45.558   Successfully created or set the value.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\Applications\Snap.exe
+2026-12-02 00:41:45.560   Value name: FriendlyAppName
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Creating or setting the value.
+2026-12-02 00:41:45.560   Successfully created or set the value.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\Applications\Snap.exe\shell\open\command
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Creating or setting the value.
+2026-12-02 00:41:45.560   Successfully created or set the value.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\Applications\Snap.exe\SupportedTypes
+2026-12-02 00:41:45.560   Value name: .mp4
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Creating or setting the value.
+2026-12-02 00:41:45.560   Successfully created or set the value.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\Applications\Snap.exe\SupportedTypes
+2026-12-02 00:41:45.560   Value name: .png
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Creating or setting the value.
+2026-12-02 00:41:45.560   Successfully created or set the value.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\.mp4\OpenWithList\Snap.exe
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Successfully created the key.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Classes\.png\OpenWithList\Snap.exe
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Successfully created the key.
+2026-12-02 00:41:45.560   -- Registry entry --
+2026-12-02 00:41:45.560   Key: HKEY_CURRENT_USER\Software\Snap
+2026-12-02 00:41:45.560   Value name: AutostartChosen
+2026-12-02 00:41:45.560   Creating or opening the key.
+2026-12-02 00:41:45.560   Creating or setting the value.
+2026-12-02 00:41:45.560   Successfully created or set the value.
+2026-12-02 00:41:45.560   Saving uninstall information.
+2026-12-02 00:41:45.560   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6B2C7E1A-5D7F-4E0B-9C8A-52454E474953}_is1
+2026-12-02 00:41:45.560   Writing uninstall key values.
+2026-12-02 00:41:45.560   Detected previous administrative 64-bit install? No
+2026-12-02 00:41:45.562   Detected previous administrative 32-bit install? No
+2026-12-02 00:41:45.600   Installation process succeeded.
+2026-12-02 00:41:45.600   Need to restart Windows? No
+2026-12-02 00:41:45.602   Deinitializing Setup.
+2026-12-02 00:41:45.608   Log closed.
