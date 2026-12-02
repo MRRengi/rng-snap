@@ -4,7 +4,7 @@ Free, open-source screenshot and screen recording tool for Windows. Small and na
 
 ![Snap demo](docs/media/demo.gif)
 
-▶ **[Watch the demo with sound](docs/media/snap-demo.mp4)** · **[Download the latest release](https://github.com/MRRengi/rng-snap/releases/latest)**
+▶ **[Watch the demo with sound](docs/media/snap-demo.mp4)** · **[Download the latest release](https://github.com/MRRengi/rng-snap/releases/latest)** · **[Website](https://rengi.dev/snap)**
 
 ## Install
 - **[Snap-Setup.exe](https://github.com/MRRengi/rng-snap/releases/latest)**: installs for your user (no admin prompt), adds Snap to the Start menu, can start it with Windows and adds "Open with Snap" for MP4 and PNG files. Uninstall from Windows Settings like any app.
